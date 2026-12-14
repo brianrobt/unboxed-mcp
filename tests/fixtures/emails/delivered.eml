@@ -1,0 +1,17 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <order-update@amazon.com>
+To: alex@example.com
+Subject: Delivered: "Kids Inline Skates, Adjustable..."
+Date: Thu, 10 Dec 2026 15:42:00 -0600
+Message-ID: <fake-0005@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>Your package was delivered.</p>
+<p>Delivered today</p>
+<p>Order # 111-0000000-0000001</p>
+</body></html>

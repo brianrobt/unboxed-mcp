@@ -1,0 +1,13 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <order-update@amazon.com>
+To: alex@example.com
+Subject: Canceled: "Doll Stroller for Toddlers, Pink"
+Date: Wed, 02 Dec 2026 08:00:00 +0000
+Message-ID: <fake-0007@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Your order 111-0000000-0000002 has been canceled.

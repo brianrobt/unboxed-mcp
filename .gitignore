@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+# Never commit real mail, tokens or local databases
+*.db
+*.sqlite
+token.json
+client_secret*.json
+real-mail/

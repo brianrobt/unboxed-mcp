@@ -1,0 +1,13 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <store-news@amazon.com>
+To: alex@example.com
+Subject: Deals picked for you
+Date: Fri, 11 Dec 2026 12:00:00 +0000
+Message-ID: <fake-promo@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Top deals this week.

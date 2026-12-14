@@ -1,0 +1,9 @@
+From: "Amazon Shipping" <orders@amazon-shipping-alerts.example>
+To: alex@example.com
+Subject: Shipped: "Your parcel"
+Date: Fri, 11 Dec 2026 12:00:00 +0000
+Message-ID: <fake-lookalike@amazon-shipping-alerts.example>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=utf-8
+
+Order #111-8888888-8888888 Tracking ID: 1Z999AA10123456784

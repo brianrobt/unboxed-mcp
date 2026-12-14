@@ -1,0 +1,18 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <shipment-tracking@amazon.com>
+To: alex@example.com
+Subject: Out for delivery: "Kids Inline Skates, Adjustable..."
+Date: Thu, 10 Dec 2026 07:30:00 -0600
+Message-ID: <fake-0004@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body>
+<p>Your package is out for delivery.</p>
+<p>Arriving today</p>
+<p>Order # 111-0000000-0000001</p>
+<p>Tracking ID: 1Z999AA10123456784</p>
+</body></html>

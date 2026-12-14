@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "unboxed-mcp"
+version = "0.1.0"
+description = "Unboxed: an MCP server for Amazon order emails. Tracks your orders from the order and shipping emails in your own mailbox (Gmail or IMAP). Read-only, local-only. Not affiliated with Amazon."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+authors = [{ name = "brianrobt" }]
+keywords = ["mcp", "model-context-protocol", "amazon", "orders", "email", "imap", "gmail"]
+classifiers = [
+  "Development Status :: 2 - Pre-Alpha",
+  "Intended Audience :: End Users/Desktop",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Communications :: Email",
+]
+dependencies = [
+  "mcp>=2.0,<3",
+]
+
+[project.optional-dependencies]
+gmail = [
+  "google-api-python-client>=2.100",
+  "google-auth>=2.20",
+  "google-auth-oauthlib>=1.1",
+]
+dev = [
+  "pytest>=8",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+unboxed-mcp = "unboxed_mcp.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/brianrobt/unboxed-mcp"
+Issues = "https://github.com/brianrobt/unboxed-mcp/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/unboxed_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["unboxed_mcp"]
+known-local-folder = ["conftest"]

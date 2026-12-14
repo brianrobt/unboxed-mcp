@@ -1,0 +1,21 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <shipment-tracking@amazon.com>
+To: alex@example.com
+Subject: Shipped: "Picture Book Set"
+Date: Sat, 12 Dec 2026 11:05:00 -0600
+Message-ID: <fake-0006@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><head>
+<script type="application/ld+json">
+{"@context": "http://schema.org", "@type": "ParcelDelivery",
+ "carrier": {"@type": "Organization", "name": "Amazon Logistics"},
+ "trackingNumber": "TBA000000000001",
+ "expectedArrivalUntil": "2026-12-16T20:00:00-06:00",
+ "partOfOrder": {"@type": "Order", "orderNumber": "111-0000000-0000003"}}
+</script>
+</head><body><p>Your package has been shipped!</p><p>Picture Book Set</p></body></html>

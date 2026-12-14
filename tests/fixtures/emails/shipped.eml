@@ -1,0 +1,19 @@
+Authentication-Results: mx.example.net;
+ dkim=pass header.i=@amazon.com header.s=fakekey;
+ spf=pass smtp.mailfrom=amazon.com;
+ dmarc=pass (p=QUARANTINE) header.from=amazon.com
+From: "Amazon.com" <shipment-tracking@amazon.com>
+To: alex@example.com
+Subject: Shipped: "Kids Inline Skates, Adjustable..."
+Date: Tue, 08 Dec 2026 18:40:00 -0600
+Message-ID: <fake-0003@email.amazon.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset=utf-8
+
+<html><body><table>
+<tr><td>Your package has been shipped!</td></tr>
+<tr><td>Arriving Thursday, December 10</td></tr>
+<tr><td>Order # 111-0000000-0000001</td></tr>
+<tr><td>Carrier: UPS</td></tr>
+<tr><td>Tracking ID: 1Z999AA10123456784</td></tr>
+</table></body></html>
